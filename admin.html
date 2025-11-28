@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+</head>
+<body>
+    <ol id="out"></ol>
+</body>
+<script>
+    let users = JSON.parse(localStorage.getItem("user")) || [];
+    const list = document.getElementById("out");
+    users.forEach(u => {
+            const item = document.createElement("li");
+            item.textContent = `📱 ${u.phone}   —   👤 ${u.name}   —   🎉 ${u.userpin}`;
+            list.appendChild(item);
+        });
+</script>
+</html>

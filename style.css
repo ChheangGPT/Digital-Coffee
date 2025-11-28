@@ -1,0 +1,303 @@
+/* --- Reset & body --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: teal;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.wrapper {
+    max-width: 400px;   /* fixed width for all devices */
+    margin: 0 auto;     /* center it */
+    width: 100%;        /* allow it to shrink ONLY if screen smaller */
+}
+
+form {
+    width: 100%;
+}
+
+/* --- Container for header + form --- */
+.container {
+  width: 90%;
+  max-width: 400px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* --- Header ---*/
+header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* --- Welcome --- */
+#title {
+  color: rgb(7, 252, 7);
+  font-size: 2.5rem;
+  font-family: fantasy;
+}
+
+header p, header span{
+  color: chocolate;
+  font-size: 2rem;
+}
+
+/* --- Input boxes --- */
+.input-box {
+  position: relative;
+  margin: 20px 0;
+  width: 100%;
+}
+
+.input-box input {
+  width: 100%;
+  padding: 12px 10px 12px 10px; /* --- space for button --- */
+  border: none;
+  border-bottom: 2px solid gray;
+  font-size: 16px;
+  outline: none;
+}
+
+.input-box label {
+  position: absolute;
+  left: 10px;
+  top: 12px;
+  color: gray;
+  transition: 0.3s;
+  pointer-events: none;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label{
+  top: -10px;
+  left: 0;
+  color: #007bff;
+  font-size: 12px;
+}
+
+.input-box input.filled ~ label {
+  top: -10px;
+  left: 0;
+  font-size: 12px;
+  color: #007bff;
+}
+
+/* --- Button inside input --- */
+.input-box .sendotp {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  margin: -5px 0;
+  transform: translateY(-50%);
+  padding: 5px 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.1s ease;
+  transform-origin: center;
+}
+.input-box .sendotp:hover {
+  background: #0056b3;
+}
+.input-box .sendotp:active {
+  transform: scale(99%) translateY(-50%);
+}
+
+/* --- Submit button --- */
+.submit-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  background: #28a745;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+/* ------- NSC -------- */
+.NSC{
+  display: flex;
+  gap: 10px;
+}
+
+/* ------- SKIP-CONFIRM ------- */
+.skip-confirm{
+  width: 50%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  background: #28a745;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.submit-btn:hover, .skip-confirm:hover {
+  background: #218838;
+}
+.submit-btn:active, .skip-confirm:active{
+  transform: scale(99%);
+}
+
+
+/* --- reset --- */
+.resetbtn{
+  background: #ffa600;
+  color: white;
+  padding: 5px 10px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  margin: 5px 0;
+}
+.resetbtn:hover{
+  background: rgb(255, 149, 0);
+}
+.resetbtn:active{
+  scale: 0.99;
+}
+
+.sign-up {
+  color: rgb(2, 2, 211);
+  cursor: pointer;
+  padding: 10px 0 0 0;
+  border: none;
+}
+@keyframes flip {
+  0% { transform: rotateY(0deg); opacity: 0; }
+  50% { transform: rotateY(180deg); opacity: 0.5; }
+  100% { transform: rotateY(360deg); opacity: 1; }
+}
+@keyframes flipBack {
+  0% { transform: rotateY(360deg); opacity: 0; }
+  50% { transform: rotateY(180deg); opacity: 0.5; }
+  100% { transform: rotateY(0deg); opacity: 1; }
+}
+#title {
+  display: inline-block;
+  transform-origin: center;
+  perspective: 1000px;
+} 
+#signUpTitle {
+  position: relative;
+  display: inline-block;
+  font-family: serif;
+  font-size: 40px;
+}
+
+/*--- For Reset and SignINUP --- */
+.buttombtn {
+  display: flex;
+  gap: 10px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+  position: relative;
+}
+
+/* ------- SEE PASSWORD OR HIDE ------- */
+.checkbox {
+  position: absolute;
+  top: 50%;
+  left: 40%;
+  scale: 1.2;
+  cursor: pointer;
+}
+
+/* ------- Date ------- */
+.dateD:not(:focus)::placeholder,
+.dateY:not(:focus)::placeholder,
+.dateM:not(:focus)::placeholder{
+  color: transparent;
+}
+.dateD:focus::placeholder,
+.dateY:focus::placeholder,
+.dateM:focus::placeholder{
+  font-size: 16px;
+}
+
+.input-boxD {
+  position: relative;
+  margin: 20px 0;
+  width: 100%;
+}
+
+.input-boxD input {
+  width: 32%;
+  border: none;
+  border-bottom: 2px solid gray;
+  font-size: 36px;
+  outline: none;
+  text-align: center;
+
+}
+
+.input-boxD label {
+  position: absolute;
+  left: 10px;
+  top: 12px;
+  color: gray;
+  transition: 0.3s;
+  pointer-events: none;
+}
+
+.input-boxD input:focus ~ label,
+.input-boxD input:valid ~ label{
+  top: -15px;
+  left: 0;
+  color: #007bff;
+  font-size: 12px;
+}
+
+.input-boxD input.filled ~ label {
+  top: -10px;
+  left: 0;
+  font-size: 12px;
+  color: #007bff;
+  padding: 12px 10px 12px 10px; /* --- space for button --- */
+}
+
+/* ------- GENDERS ------- */
+.genderOptions{
+  width: 90px;
+  height: 90px;
+  display: grid;
+  justify-content: center;
+  position: relative;
+  padding: 5px 0;
+  top: 5px;
+  overflow: hidden;
+}
+.genderOptions span{
+  border-bottom: white 1px solid;
+  position: relative;
+}
+.genderOptions span:hover{
+  scale: 99%;
+  padding: 10px;
+  color: red;
+  cursor: pointer;
+}
+
+/*--- high show input --- */
+.hide {
+  display: none;}
+.show {
+  display: block;}
+

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<title>Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container wrapper" id="container">
+    <header class="headers">
+      <p><span id="title">CAFETERIA</span></p>
+      <p id="signUpTitle">Sign Up</p> 
+    </header>
+    <form action="homepage.html" method="get" enctype="multipart/form-data">
+      <div class="input-box hide" id="divFirstName">
+        <input class="username" id="firstname" type="text"  required>
+        <label for="username">First Name</label>
+        <span id="firstnameError" class="error"></span>
+      </div>
+
+      <div class="input-box hide" id="divLastName">
+        <input class="lastname" id="lastname" type="text" required>
+        <label for="lastname">Last Name</label>
+        <span id="lastnameError" class="error"></span>
+      </div>
+
+      <div class="input-boxD show" id="divDate">
+        <input class="dateY" id="dateY" type="text" maxlength="4" required>
+        <input class="dateM" id="dateM" type="text" maxlength="2" required>
+        <input class="dateD" id="dateD" type="text" maxlength="2" required>
+        <label for="date">Birthday</label>
+        <span id="dateError" class="error"></span>
+      </div>
+
+      <div class="input-box show" id="divGender">
+        <input class="gender" id="gender" type="text" required>
+        <label for="gender">Gender</label>
+        <span id="genderError" class="error"></span>
+        <div class="genderOptions hide" id="genderOptions">
+          <span id="male">Male</span>
+          <span id="female">Female</span>
+          <span id="others">Others</span>
+        </div>
+      </div>
+
+      <div class="input-box hide" id="divPhone">
+        <input class="phone" id="phone" type="tel" required>
+        <label for="phone">Phone Number</label>
+        <span id="phoneError" class="error"></span>
+        <button type="button" class="sendotp show" id="SendOTP">Send OTP</button>
+      </div>
+
+      <div class="input-box hide" id="divOTP">
+        <input class="otp" id="otp" type="text" maxlength="6" required>
+        <label for="otp">OTP</label>
+        <span id="otpError" class="error"></span>
+      </div>
+
+      <div class="input-box hide" id="divPin">
+        <input class="pin" id="pin" type="password" required>
+        <label for="pin">PIN</label>
+        <span id="pinError" class="error"></span>
+        <input type="checkbox" id="checkbox" class="checkbox">
+        <title title="checkbox">Show password</title>
+      </div>
+
+      <div class="input-box hide" id="divPinCon">
+        <input class="pincon" id="pincon" type="password" required>
+        <label for="pincon">Confirm PIN</label>
+        <span id="pinconError" class="error"></span>
+      </div>
+
+
+      <span id="buttomError" class="error"></span>
+      <button type="submit" class="submit-btn show" id="RegisterAndLogin">Next</button>
+      <div class="NSC">
+        <button class="skip-confirm hide" id="skipbtn" type="submit">Skip</button>
+        <button class="skip-confirm hide" id="confirmbtn" type="submit">Confirm</button>
+      </div>  
+      <div class="buttombtn">
+        <button class="resetbtn show" id="reset">Reset</button>
+        <p class="sign-up show" id="loginAndSignup">Have one? Sign In</p>
+      </div>
+    </form>
+  </div>
+  <script src="index.js"></script>
+</body>
+</html>

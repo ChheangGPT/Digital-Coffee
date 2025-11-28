@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+</head>
+<body>
+    <h2 id="welcomeName"></h2>
+   
+
+    <script>
+        const welcomeName = document.getElementById("welcomeName");
+
+        const currentUser = JSON.parse(localStorage.getItem("currentUser"));
+
+        if (!currentUser) {
+            window.location.href = "registration.html";
+        }
+        if (currentUser && currentUser.phone) {
+            welcomeName.textContent = "Welcome, " + currentUser.name + "!";
+        } else {
+            welcomeName.textContent = "Welcome!";
+        }
+
+    </script>
+</body>
+</html>
